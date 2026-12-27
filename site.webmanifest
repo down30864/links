@@ -1,0 +1,15 @@
+{
+  "name": "SolsticeProfit — All Links",
+  "short_name": "SolsticeProfit",
+  "description": "All official SolsticeProfit links in one place — YouTube, Instagram, TikTok, X, Telegram, Kick, Discord and business email.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#040A14",
+  "theme_color": "#061525",
+  "icons": [
+    { "src": "assets/avatar_256.png", "sizes": "256x256", "type": "image/png", "purpose": "any" },
+    { "src": "assets/avatar_512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
