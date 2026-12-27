@@ -2,6 +2,8 @@
 
 `WEBSITE/` folder hi poori website hai — koi build step nahi, seedha GitHub Pages par live ho jati hai.
 
+> **✅ LIVE:** https://down30864.github.io/links/ · Repo: https://github.com/down30864/links (`main` → `/ (root)`)
+
 ## Site mein kya hai
 
 | File / folder | Kya hai |
@@ -73,19 +75,20 @@ Live URL: `https://USERNAME.github.io/` (repo ka naam **exactly** `USERNAME.gith
 
 ---
 
-## Live hone ke baad — zaroori steps
+## ✅ Live status (published)
 
-1. **Site test karein:** har card ka link, email `mailto:`, Copy button (toast: "Email copied").
-2. **Social share preview theek karein** — `WEBSITE/index.html` ke `<head>` mein:
-   - `og:image` aur `twitter:image` ko absolute URL banayein:
-     `https://USERNAME.github.io/links/assets/og-image.png`
-   - `<meta property="og:url" content="https://USERNAME.github.io/links/">` aur `<link rel="canonical" href="https://USERNAME.github.io/links/">` add karein.
-   - (Relative `og:image` ko WhatsApp/X/Discord previews ignore karte hain — isliye ye step zaroori hai.)
-   - Phir `git add -A && git commit -m "Set canonical + OG URLs" && git push` (ya bat dobara chalayein).
-3. **Profiles par live URL lagayein:** jin files mein `[LINK HUB URL]` likha hai:
-   `YOUTUBE/PROFILE.md` (description + Links), `INSTAGRAM/PROFILE.md`, `TIKTOK/PROFILE.md`, `X/PROFILE.md` (Website), `KICK/PROFILE.md` (socials), `TELEGRAM/PROFILE.md`, `PROFILE_KIT.md`, `START_HERE.md`.
-4. **Business email** `solsticeprofit@gmail.com` profiles mein add karein (docs mein already fill hai).
-5. *(Optional)* **Custom domain** (baad mein): repo Settings → Pages → Custom domain → misal `links.solsticeprofit.com` → apne domain provider par CNAME record `links` → `USERNAME.github.io` → "Enforce HTTPS" tick karein.
+- **Live URL:** https://down30864.github.io/links/
+- **GitHub repo:** https://github.com/down30864/links (public, branch `main`, folder `/ (root)`, Pages "Deploy from a branch")
+- **Note:** GitHub account jo sign-in hua wo `down30864` tha (display name `solsticeprofit`), is liye URL `down30864.github.io/links/` hai. Baad mein GitHub username rename karne par URL `https://<new-username>.github.io/links/` ho jayega — tab `index.html` ke canonical/OG URLs aur profiles ka link update karna hoga.
+- **Rebuild time:** push ke baad GitHub Pages ~30 seconds mein build ho jata hai (Actions/deployments check: repo → Settings → Pages).
+
+## Live hone ke baad — kya ho chuka hai
+
+1. **Site test:** live URL par 200 OK, saare assets (fonts, `og-image.png`, favicon, manifest) load ho rahe hain, 7 cards + email + disclaimer render ho rahe hain, Twitch card nahi hai (aap ki request).
+2. **Social share preview set:** `WEBSITE/index.html` ke `<head>` mein canonical, `og:url`, absolute `og:image` / `twitter:image` (`https://down30864.github.io/links/assets/og-image.png`) aur JSON-LD `url` already live URL par set hain.
+3. **Profiles par live URL add ho gaya:** `YOUTUBE/PROFILE.md`, `INSTAGRAM/PROFILE.md`, `TIKTOK/PROFILE.md`, `X/PROFILE.md`, `TELEGRAM/PROFILE.md`, `PROFILE_KIT.md`, `START_HERE.md`, `BRAND/BRAND_GUIDE.md`.
+4. **Business email** `solsticeprofit@gmail.com` profiles mein fill hai.
+5. *(Optional)* **Custom domain** (baad mein): repo Settings → Pages → Custom domain → misal `links.solsticeprofit.com` → apne domain provider par CNAME record `links` → `down30864.github.io` → "Enforce HTTPS" tick karein.
 
 ---
 
