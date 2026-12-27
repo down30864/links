@@ -2,7 +2,7 @@
 
 `WEBSITE/` folder hi poori website hai — koi build step nahi, seedha GitHub Pages par live ho jati hai.
 
-> **✅ LIVE:** https://down30864.github.io/links/ · Repo: https://github.com/down30864/links (`main` → `/ (root)`)
+> **✅ LIVE:** https://down30864.github.io/links/ · **Short link:** https://tinyurl.com/solsticeprofit · Repo: https://github.com/down30864/links (`main` → `/ (root)`)
 
 ## Site mein kya hai
 
@@ -78,6 +78,7 @@ Live URL: `https://USERNAME.github.io/` (repo ka naam **exactly** `USERNAME.gith
 ## ✅ Live status (published)
 
 - **Live URL:** https://down30864.github.io/links/
+- **Short link:** https://tinyurl.com/solsticeprofit (TinyURL custom alias, HTTP 308 → live URL; click test verified)
 - **GitHub repo:** https://github.com/down30864/links (public, branch `main`, folder `/ (root)`, Pages "Deploy from a branch")
 - **Note:** GitHub account jo sign-in hua wo `down30864` tha (display name `solsticeprofit`), is liye URL `down30864.github.io/links/` hai. Baad mein GitHub username rename karne par URL `https://<new-username>.github.io/links/` ho jayega — tab `index.html` ke canonical/OG URLs aur profiles ka link update karna hoga.
 - **Rebuild time:** push ke baad GitHub Pages ~30 seconds mein build ho jata hai (Actions/deployments check: repo → Settings → Pages).
